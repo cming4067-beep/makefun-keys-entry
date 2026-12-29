@@ -1,0 +1,1 @@
+import { mkdirSync, writeFileSync } from "node:fs"; mkdirSync("/output", { recursive: true }); writeFileSync("/output/entry.txt", "I didn't lock my keys inside \u2014 I promoted them to indoor security, and they're taking the job very seriously.\n");
